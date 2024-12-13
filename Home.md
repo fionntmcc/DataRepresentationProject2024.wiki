@@ -32,34 +32,34 @@ To get started with the project, clone the repository and follow the installatio
     npm install
     cd ..
     ```
-Install the following dependencies:
-axios^1.7.8
-body-parser ^1.20.3
-    bootstrap ^5.3.3
-    browserify-zlib ^0.2.0
-    buffer ^6.0.3
-    cors ^2.8.5
-    dotenv ^16.4.7
-    express ^4.21.1
-    fs ^0.0.1-security
-    install ^0.13.0
-    mdb-react-ui-kit ^9.0.0
-    mongodb ^6.11.0
-    mongoose ^8.8.4
-    multer ^1.4.5-lts.1
-    nodemon ^3.1.7
-    querystring ^0.2.1
-    react ^18.3.1
-    react-bootstrap ^2.10.6
-    react-dom ^18.3.1
-    react-dotenv ^0.1.3
-    react-navigation ^5.0.0
-    react-responsive ^10.0.0
-    react-router-dom ^7.0.1
-    react-scripts 5.0.1
-    react-toggle ^4.1.3
-    web-vitals ^2.1.4
-    zlib: ^1.0.5
+4. Install the following dependencies:
+    * axios^1.7.8
+    * body-parser ^1.20.3
+    * bootstrap ^5.3.3
+    * browserify-zlib ^0.2.0
+    * buffer ^6.0.3
+    * cors ^2.8.5
+    * dotenv ^16.4.7
+    * express ^4.21.1
+    * fs ^0.0.1-security
+    * install ^0.13.0
+    * mdb-react-ui-kit ^9.0.0
+    * mongodb ^6.11.0
+    * mongoose ^8.8.4
+    * multer ^1.4.5-lts.1
+    * nodemon ^3.1.7
+    * querystring ^0.2.1
+    * react ^18.3.1
+    * react-bootstrap ^2.10.6
+    * react-dom ^18.3.1
+    * react-dotenv ^0.1.3
+    * react-navigation ^5.0.0
+    * react-responsive ^10.0.0
+    * react-router-dom ^7.0.1
+    * react-scripts 5.0.1
+    * react-toggle ^4.1.3
+    * web-vitals ^2.1.4
+    * zlib: ^1.0.5
 
 4. Set up environment variables by creating a `.env` file in the root directory and adding the required variables.
 
